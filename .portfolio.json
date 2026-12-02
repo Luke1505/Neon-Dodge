@@ -1,0 +1,24 @@
+{
+  "$schema": "https://megaluke.de/portfolio.schema.json",
+  "title": "Neon Dodge",
+  "tagline": "Fast-paced arcade survival game with power-ups and splittable hazards, playable in Canvas.",
+  "description": "Arcade dodge survival game originally written in Python and ported to HTML5 Canvas, featuring Shield, Slow-Mo, Bomb, Shrink, Companion Turret, and Extra Life pickups alongside dynamic splitting obstacles.",
+  "category": "games",
+  "visibility": "public",
+  "interactiveStage": false,
+  "priority": 84,
+  "tags": [
+    "Python",
+    "Canvas 2D",
+    "Arcade"
+  ],
+  "highlights": [
+    "6 active power-ups including Slow-Mo, Companion Turret, and Screen Bomb",
+    "Splittable arena hazards with progressive wave scaling"
+  ],
+  "preview": {
+    "type": "widget",
+    "widgetId": "neon-dodge",
+    "label": "Play Neon Dodge"
+  }
+}
